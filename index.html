@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Vérification de sécurité</title>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <script>
+      function onSuccess(token) {
+        // Logique de redirection après validation
+        window.location.href = "https://www.roblox.com/fr/communities/966782400/BlocPlay-Studios#!/about";
+      }
+    </script>
+  </head>
+  <body>
+    <h2>Veuillez confirmer que vous n'êtes pas un robot</h2>
+    <form action="?" method="POST">
+      <div class="g-recaptcha" data-sitekey="6Ld9HXssAAAAAAb1GTbYMbwP6fv3upfLEqSy6L2o" data-callback="onSuccess"></div>
+    </form>
+  </body>
+</html>
